@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "QualtricsExperience",
-            url: "https://s3-us-west-2.amazonaws.com/si-mobile-sdks/exp/ios/0.13.0/QualtricsExperience.zip",
-            checksum: "eda05b3126eae2886a32a0e85d4fbf74ea6aa22aff184a1e838d382d38c5c1e7"
+            url: "https://s3-us-west-2.amazonaws.com/si-mobile-sdks/exp/ios/0.14.0/QualtricsExperience.zip",
+            checksum: "db6b53259ddcb47125ee8fd3ac41954613ebec3d3ec8dbbc6b1ddca68339a586"
         )
     ]
 )
